@@ -1,5 +1,5 @@
 # Purpose
-This wiki post will guide you on how to obtain your OnAir `CompanyId`, `ApiKey` and/or `VirtualAirlineId` from the OnAir Companyion app.
+This wiki post will guide you on how to obtain your OnAir `CompanyId`, `ApiKey` and/or `VirtualAirlineId` from the OnAir Companion app.
 
 ## Table of contents
 * [Obtaining Your Company ID, Company Api Key](#obtaining-your-company-id-company-api-key)
