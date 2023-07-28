@@ -13,7 +13,7 @@ To teach You how to install and configure the OnAirDiscordBot on your workstatio
     1. discord clientId - see [this](https://github.com/VAMSApp/OnAirDiscordBot/wiki/How-to-register-a-new-discord-bot) wiki post to learn how to obtain
     1. discord guildId - see [this](https://github.com/VAMSApp/OnAirDiscordBot/wiki/How-to-register-a-new-discord-bot) wiki post to learn how to obtain
     1. discord owners - ownerId, obtain in Discord server by copying Server owner's User ID
-    1. discord channels - discord server channelId, refer to comments in `config.ts`
+    1. discord channels - discord server channelId, obtain in Discord by right clicking the desired channel and **clicking Copy Channel ID**
     1. onair keys, companyId - see [this](https://github.com/VAMSApp/OnAirDiscordBot/wiki/How-to-obtain-CompanyID,-VirtualAirlineID,-ApiKey-from-OnAir) wiki post to learn how to obtain
     1. onair keys, vaId - see [this](https://github.com/VAMSApp/OnAirDiscordBot/wiki/How-to-obtain-CompanyID,-VirtualAirlineID,-ApiKey-from-OnAir) wiki post to learn how to obtain
     1. onair keys, apiKey - see [this](https://github.com/VAMSApp/OnAirDiscordBot/wiki/How-to-obtain-CompanyID,-VirtualAirlineID,-ApiKey-from-OnAir) wiki post to learn how to obtain
