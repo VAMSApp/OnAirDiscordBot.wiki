@@ -1,5 +1,7 @@
 # Purpose
-outline how to run the onairdiscordbot using the latest docker image, passing all of the required environment variables into the command. Just replace each environment variables example value with the correct value and run this in a docker enabled shell prompt.
+outline how to run the onairdiscordbot using the latest docker image, passing all of the required environment variables into the command.
+
+Just replace each environment variable in the example with the correct value and run this in a docker enabled shell prompt.
 
 ## Steps
 ```
