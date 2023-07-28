@@ -6,7 +6,7 @@ Create a new file, `docker-compose.yml` using the example provided below, replac
 You will need to:
 1. Obtain the required OnAir Key's, see [this](https://github.com/VAMSApp/OnAirDiscordBot/wiki/Obtaining-Your-OnAir-Credentials) wiki for more info
 1. Register a new bot and with Discord via their developer portal, see [this](https://github.com/VAMSApp/OnAirDiscordBot/wiki/How-to-register-a-new-discord-bot) wiki for more info
-  - Keep note of the `ApplicationID` and the `Token`
+    - Keep note of the `ApplicationID` and the `Token`
 
 ## Starting
 - `docker-compose up -d`, `-d` is detached mode
